@@ -1,0 +1,10 @@
+Promoter Predictor Model Metadata
+========================================
+
+best_params: {'svm__C': 0.1, 'svm__kernel': 'linear'}
+best_cv_score: 0.770721204083273
+test_accuracy: 0.8
+test_precision: 0.9285714285714286
+test_recall: 0.65
+test_f1: 0.7647058823529411
+test_auc: 0.875
